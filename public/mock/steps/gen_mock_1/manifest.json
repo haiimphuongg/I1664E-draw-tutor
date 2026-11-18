@@ -1,0 +1,10 @@
+{
+  "generation_id": "gen_mock_1",
+  "steps": [
+    {
+      "index": 1,
+      "name": "Whole portrait",
+      "image_path": "steps/gen_mock/step_06.svg"
+    }
+  ]
+}

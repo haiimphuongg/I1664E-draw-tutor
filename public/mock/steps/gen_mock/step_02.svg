@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 1188" width="840" height="1188">
+  <rect width="840" height="1188" fill="#fff"/>
+  <ellipse cx="420" cy="520" rx="190" ry="250" stroke="#9a9a9a" stroke-width="3" fill="none" stroke-dasharray="10 8"/>
+  <line x1="420" y1="250" x2="420" y2="790" stroke="#9a9a9a" stroke-width="3" fill="none" stroke-dasharray="10 8"/>
+  <path d="M350 745 L345 880 M490 745 L495 880" stroke="#9a9a9a" stroke-width="3" fill="none" stroke-dasharray="10 8"/>
+  <path d="M345 880 Q250 900 120 960 L80 1188 M495 880 Q590 900 720 960 L760 1188" stroke="#9a9a9a" stroke-width="3" fill="none" stroke-dasharray="10 8"/>
+  <line x1="210" y1="520" x2="630" y2="520" stroke="#9a9a9a" stroke-width="3" fill="none" stroke-dasharray="10 8"/>
+  <line x1="300" y1="625" x2="540" y2="625" stroke="#9a9a9a" stroke-width="3" fill="none" stroke-dasharray="10 8"/>
+  <line x1="320" y1="690" x2="520" y2="690" stroke="#9a9a9a" stroke-width="3" fill="none" stroke-dasharray="10 8"/>
+  <line x1="250" y1="340" x2="590" y2="340" stroke="#9a9a9a" stroke-width="3" fill="none" stroke-dasharray="10 8"/>
+  <path d="M296 505 v30 M372 505 v30 M468 505 v30 M544 505 v30" stroke="#9a9a9a" stroke-width="3" fill="none" stroke-dasharray="10 8"/>
+</svg>

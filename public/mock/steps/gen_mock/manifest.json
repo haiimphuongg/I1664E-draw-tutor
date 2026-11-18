@@ -1,0 +1,35 @@
+{
+  "generation_id": "gen_mock",
+  "steps": [
+    {
+      "index": 1,
+      "name": "Head and shoulders",
+      "image_path": "steps/gen_mock/step_01.svg"
+    },
+    {
+      "index": 2,
+      "name": "Proportion lines",
+      "image_path": "steps/gen_mock/step_02.svg"
+    },
+    {
+      "index": 3,
+      "name": "Eyes and eyebrows",
+      "image_path": "steps/gen_mock/step_03.svg"
+    },
+    {
+      "index": 4,
+      "name": "Nose, mouth and ears",
+      "image_path": "steps/gen_mock/step_04.svg"
+    },
+    {
+      "index": 5,
+      "name": "Hair",
+      "image_path": "steps/gen_mock/step_05.svg"
+    },
+    {
+      "index": 6,
+      "name": "Light shading",
+      "image_path": "steps/gen_mock/step_06.svg"
+    }
+  ]
+}

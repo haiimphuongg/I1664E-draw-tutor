@@ -1,0 +1,20 @@
+{
+  "generation_id": "gen_mock_3",
+  "steps": [
+    {
+      "index": 1,
+      "name": "Big shapes and guides",
+      "image_path": "steps/gen_mock/step_02.svg"
+    },
+    {
+      "index": 2,
+      "name": "Features",
+      "image_path": "steps/gen_mock/step_04.svg"
+    },
+    {
+      "index": 3,
+      "name": "Hair and shading",
+      "image_path": "steps/gen_mock/step_06.svg"
+    }
+  ]
+}
